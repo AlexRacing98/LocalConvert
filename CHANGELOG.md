@@ -2,6 +2,16 @@
 
 Release downloads are available on the [Releases page](https://github.com/AlexRacing98/LocalConvert/releases).
 
+## Android 1.9.9 — November 30, 2026
+
+- Added tool search by name or description and a category selector.
+- Search and category filters work together, show matching tool counts, and can be reset with Clear filters.
+- Filters stay selected when returning from a tool.
+- Added the Christmas launcher icon with support for Android icon shapes and themed icons.
+- Improved navigation-label fit on smaller screens and with larger text.
+
+[Download Android 1.9.9](https://github.com/AlexRacing98/LocalConvert/releases/tag/android-v1.9.9)
+
 ## Windows 1.9.4 — November 26, 2026
 
 - Added offline English and Simplified Chinese privacy policies, explicit Agree/Reject choices, and Withdraw agreement in Settings.
