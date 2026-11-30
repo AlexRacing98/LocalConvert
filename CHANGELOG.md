@@ -2,6 +2,13 @@
 
 Release downloads are available on the [Releases page](https://github.com/AlexRacing98/LocalConvert/releases).
 
+## Windows 1.9.4.1 — November 30, 2026
+
+- Added the Christmas app icon with rounded corners and transparent edges.
+- Updated the executable, window and sidebar icons, with multiple sizes for Windows shortcuts and taskbar icons.
+
+[Download Windows 1.9.4.1](https://github.com/AlexRacing98/LocalConvert/releases/tag/windows-v1.9.4.1)
+
 ## Android 1.9.9 — November 30, 2026
 
 - Added tool search by name or description and a category selector.
