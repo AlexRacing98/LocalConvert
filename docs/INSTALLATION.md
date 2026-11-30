@@ -24,7 +24,7 @@ The APK includes offline image decoders. HEIC/HEIF decoding requires an ARM devi
 
 **Requires 64-bit Windows 10 version 1809 or newer, or Windows 11.**
 
-1. Download [LocalConvert-Windows-1.9.4-portable.zip](https://github.com/AlexRacing98/LocalConvert/releases/download/windows-v1.9.4/LocalConvert-Windows-1.9.4-portable.zip).
+1. Download [LocalConvert-Windows-1.9.4.1-portable.zip](https://github.com/AlexRacing98/LocalConvert/releases/download/windows-v1.9.4.1/LocalConvert-Windows-1.9.4.1-portable.zip).
 2. Extract the **entire ZIP** to a normal folder.
 3. Open the extracted **LocalConvert** folder.
 4. Run **LocalConvert.exe**.
@@ -57,6 +57,6 @@ These SHA-256 checksums identify the current published files. Compare the downlo
 | File | SHA-256 |
 | :-- | :-- |
 | `LocalConvert-1.9.9-Release.apk` | `4f12eb486a8883368ec225b56a3f8c3e84f049d6f4498d317b065af8fc3aa669` |
-| `LocalConvert-Windows-1.9.4-portable.zip` | `f2a649a0d6d4031b33c7b46796a850a7a4b2cbcc73373ea0f29ae27bf936454e` |
+| `LocalConvert-Windows-1.9.4.1-portable.zip` | `825393783a5bf87f3126a018a509c97901b3f8720bbee3615cde1f9036ccabe3` |
 
 Need more help? See [Support](../SUPPORT.md).
