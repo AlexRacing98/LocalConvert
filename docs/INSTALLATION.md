@@ -6,7 +6,7 @@ Download official builds from [AlexRacing98/LocalConvert Releases](https://githu
 
 **Requires Android 8.0 or newer.** Google Play Services are not required.
 
-1. Download [LocalConvert-1.9.8-Release.apk](https://github.com/AlexRacing98/LocalConvert/releases/download/android-v1.9.8/LocalConvert-1.9.8-Release.apk) on your Android device.
+1. Download [LocalConvert-1.9.9-Release.apk](https://github.com/AlexRacing98/LocalConvert/releases/download/android-v1.9.9/LocalConvert-1.9.9-Release.apk) on your Android device.
 2. Open the downloaded APK and follow Android’s installation prompts.
 3. Open **LocalConvert**, read the privacy policy and choose **Agree**, then select a tool from Home or Tools.
 
@@ -14,7 +14,7 @@ The app works locally. Camera access is used for QR scanning; files and images a
 
 ### Updating Android
 
-Version 1.9.8 uses the AppGallery release signing certificate. It can update existing AppGallery release builds with the same certificate while keeping settings.
+Version 1.9.9 uses the same signing certificate as Android 1.9.8 and the AppGallery release builds. It can update those installations while keeping local settings.
 
 Older GitHub APKs, including the previous GitHub 1.9.6 download, used a different certificate and cannot be updated directly with this build. If Android reports a signature conflict, save any needed files outside the app before uninstalling the old build and installing this one. Uninstalling clears local settings, history and recommendations.
 
@@ -56,7 +56,7 @@ These SHA-256 checksums identify the current published files. Compare the downlo
 
 | File | SHA-256 |
 | :-- | :-- |
-| `LocalConvert-1.9.8-Release.apk` | `f3ae102f6069b3bced08ec7147d8207735246c3687035a4e8d94132259cfc89c` |
+| `LocalConvert-1.9.9-Release.apk` | `4f12eb486a8883368ec225b56a3f8c3e84f049d6f4498d317b065af8fc3aa669` |
 | `LocalConvert-Windows-1.9.4-portable.zip` | `f2a649a0d6d4031b33c7b46796a850a7a4b2cbcc73373ea0f29ae27bf936454e` |
 
 Need more help? See [Support](../SUPPORT.md).
