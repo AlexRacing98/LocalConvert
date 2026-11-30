@@ -20,21 +20,21 @@
 <p align="center">
   <a href="https://github.com/AlexRacing98/LocalConvert/releases/download/android-v1.9.9/LocalConvert-1.9.9-Release.apk"><img src="docs/assets/download-android.svg" alt="Download LocalConvert 1.9.9 for Android" width="235"></a>
   &nbsp;
-  <a href="https://github.com/AlexRacing98/LocalConvert/releases/download/windows-v1.9.4/LocalConvert-Windows-1.9.4-portable.zip"><img src="docs/assets/download-windows.svg" alt="Download LocalConvert 1.9.4 for Windows" width="235"></a>
+  <a href="https://github.com/AlexRacing98/LocalConvert/releases/download/windows-v1.9.4.1/LocalConvert-Windows-1.9.4.1-portable.zip"><img src="docs/assets/download-windows.svg" alt="Download LocalConvert 1.9.4.1 for Windows" width="235"></a>
 </p>
 
 | Platform | Requirements | Get started |
 | :-- | :-- | :-- |
 | **Android 1.9.9** | Android 8.0 or newer · no Google Play Services required | Download the APK and follow Android’s installation prompts. |
-| **Windows 1.9.4** | 64-bit Windows 10, version 1809 or newer, or Windows 11 | Extract the **entire ZIP**, then open **LocalConvert.exe**. Keep the `_internal` folder beside it. |
+| **Windows 1.9.4.1** | 64-bit Windows 10, version 1809 or newer, or Windows 11 | Extract the **entire ZIP**, then open **LocalConvert.exe**. Keep the `_internal` folder beside it. |
 
 Windows includes its runtime: no separate Python or Microsoft Office installation is needed. The executable is currently unsigned.
 
-[Android release notes](https://github.com/AlexRacing98/LocalConvert/releases/tag/android-v1.9.9) · [Windows release notes](https://github.com/AlexRacing98/LocalConvert/releases/tag/windows-v1.9.4) · [Installation guide](docs/INSTALLATION.md)
+[Android release notes](https://github.com/AlexRacing98/LocalConvert/releases/tag/android-v1.9.9) · [Windows release notes](https://github.com/AlexRacing98/LocalConvert/releases/tag/windows-v1.9.4.1) · [Installation guide](docs/INSTALLATION.md)
 
 **New in Android 1.9.9:** Search tools by name or description, filter by category, and enjoy the Christmas app icon. Search and category filters work together and stay selected when you return from a tool. Upgrading from an older GitHub APK? Read the [signing-key transition instructions](docs/INSTALLATION.md#updating-android) first.
 
-**New in Windows 1.9.4:** Offline English and Simplified Chinese privacy policies, Agree/Reject choices and withdrawal in Settings, plus AVIF, JPEG XL and HEIC/HEIF input support across image tools, Images to PDF and QR image scanning.
+**New in Windows 1.9.4.1:** A Christmas app icon with rounded corners and transparent edges, shown on the executable, app window and sidebar.
 
 ## A workspace that feels like yours
 
