@@ -6,7 +6,7 @@ Download official builds from [AlexRacing98/LocalConvert Releases](https://githu
 
 **Requires Android 8.0 or newer.** Google Play Services are not required.
 
-1. Download [LocalConvert-1.9.9-Release.apk](https://github.com/AlexRacing98/LocalConvert/releases/download/android-v1.9.9/LocalConvert-1.9.9-Release.apk) on your Android device.
+1. Download [LocalConvert-2.1.0.3-Release.apk](https://github.com/AlexRacing98/LocalConvert/releases/download/android-v2.1.0.3/LocalConvert-2.1.0.3-Release.apk) on your Android device.
 2. Open the downloaded APK and follow Android’s installation prompts.
 3. Open **LocalConvert**, read the privacy policy and choose **Agree**, then select a tool from Home or Tools.
 
@@ -14,7 +14,7 @@ The app works locally. Camera access is used for QR scanning; files and images a
 
 ### Updating Android
 
-Version 1.9.9 uses the same signing certificate as Android 1.9.8 and the AppGallery release builds. It can update those installations while keeping local settings.
+Android 2.1.0.3 uses the same signing certificate as the GitHub release of Android 2.0.0.3. Install the update over that version to keep your local settings.
 
 Older GitHub APKs, including the previous GitHub 1.9.6 download, used a different certificate and cannot be updated directly with this build. If Android reports a signature conflict, save any needed files outside the app before uninstalling the old build and installing this one. Uninstalling clears local settings, history and recommendations.
 
@@ -24,7 +24,7 @@ The APK includes offline image decoders. HEIC/HEIF decoding requires an ARM devi
 
 **Requires 64-bit Windows 10 version 1809 or newer, or Windows 11.**
 
-1. Download [LocalConvert-Windows-1.9.4.1-portable.zip](https://github.com/AlexRacing98/LocalConvert/releases/download/windows-v1.9.4.1/LocalConvert-Windows-1.9.4.1-portable.zip).
+1. Download [LocalConvert-Windows-2.0.5.2-portable.zip](https://github.com/AlexRacing98/LocalConvert/releases/download/windows-v2.0.5.2/LocalConvert-Windows-2.0.5.2-portable.zip).
 2. Extract the **entire ZIP** to a normal folder.
 3. Open the extracted **LocalConvert** folder.
 4. Run **LocalConvert.exe**.
@@ -56,7 +56,7 @@ These SHA-256 checksums identify the current published files. Compare the downlo
 
 | File | SHA-256 |
 | :-- | :-- |
-| `LocalConvert-1.9.9-Release.apk` | `4f12eb486a8883368ec225b56a3f8c3e84f049d6f4498d317b065af8fc3aa669` |
-| `LocalConvert-Windows-1.9.4.1-portable.zip` | `825393783a5bf87f3126a018a509c97901b3f8720bbee3615cde1f9036ccabe3` |
+| `LocalConvert-2.1.0.3-Release.apk` | `8913f01d6abb03abe1189e7245f0fd5e24154b13add5bd326b3c3bccdd526079` |
+| `LocalConvert-Windows-2.0.5.2-portable.zip` | `ed22c4616b820659d81ecfa4da97b909d81c965b3d6832e2ffa52e38e1704b7a` |
 
 Need more help? See [Support](../SUPPORT.md).

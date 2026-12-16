@@ -18,23 +18,27 @@
 ## Download
 
 <p align="center">
-  <a href="https://github.com/AlexRacing98/LocalConvert/releases/download/android-v1.9.9/LocalConvert-1.9.9-Release.apk"><img src="docs/assets/download-android.svg" alt="Download LocalConvert 1.9.9 for Android" width="235"></a>
+  <a href="https://github.com/AlexRacing98/LocalConvert/releases/download/android-v2.1.0.3/LocalConvert-2.1.0.3-Release.apk"><img src="docs/assets/download-android.svg" alt="Download LocalConvert 2.1.0.3 for Android" width="235"></a>
   &nbsp;
-  <a href="https://github.com/AlexRacing98/LocalConvert/releases/download/windows-v1.9.4.1/LocalConvert-Windows-1.9.4.1-portable.zip"><img src="docs/assets/download-windows.svg" alt="Download LocalConvert 1.9.4.1 for Windows" width="235"></a>
+  <a href="https://github.com/AlexRacing98/LocalConvert/releases/download/windows-v2.0.5.2/LocalConvert-Windows-2.0.5.2-portable.zip"><img src="docs/assets/download-windows.svg" alt="Download LocalConvert 2.0.5.2 for Windows" width="235"></a>
 </p>
 
 | Platform | Requirements | Get started |
 | :-- | :-- | :-- |
-| **Android 1.9.9** | Android 8.0 or newer · no Google Play Services required | Download the APK and follow Android’s installation prompts. |
-| **Windows 1.9.4.1** | 64-bit Windows 10, version 1809 or newer, or Windows 11 | Extract the **entire ZIP**, then open **LocalConvert.exe**. Keep the `_internal` folder beside it. |
+| **Android 2.1.0.3** | Android 8.0 or newer · no Google Play Services required | Download the APK and follow Android’s installation prompts. |
+| **Windows 2.0.5.2** | 64-bit Windows 10, version 1809 or newer, or Windows 11 | Extract the **entire ZIP**, then open **LocalConvert.exe**. Keep the `_internal` folder beside it. |
 
 Windows includes its runtime: no separate Python or Microsoft Office installation is needed. The executable is currently unsigned.
 
-[Android release notes](https://github.com/AlexRacing98/LocalConvert/releases/tag/android-v1.9.9) · [Windows release notes](https://github.com/AlexRacing98/LocalConvert/releases/tag/windows-v1.9.4.1) · [Installation guide](docs/INSTALLATION.md)
+[Android release notes](https://github.com/AlexRacing98/LocalConvert/releases/tag/android-v2.1.0.3) · [Windows release notes](https://github.com/AlexRacing98/LocalConvert/releases/tag/windows-v2.0.5.2) · [Installation guide](docs/INSTALLATION.md)
 
-**New in Android 1.9.9:** Search tools by name or description, filter by category, and enjoy the Christmas app icon. Search and category filters work together and stay selected when you return from a tool. Upgrading from an older GitHub APK? Read the [signing-key transition instructions](docs/INSTALLATION.md#updating-android) first.
+**New on Android and Windows**
 
-**New in Windows 1.9.4.1:** A Christmas app icon with rounded corners and transparent edges, shown on the executable, app window and sidebar.
+All 45 tools now support Simplified Chinese. Choose English, 简体中文, or your system language in **Settings**. In the Chinese interface, search in either language. Enter a full tool name like **Images to PDF** to find that exact conversion.
+
+On Windows, you can also use installed Chinese fonts for PDFs and image watermarks.
+
+Upgrading from an older GitHub APK? Read the [signing-key transition instructions](docs/INSTALLATION.md#updating-android) first.
 
 ## A workspace that feels like yours
 
