@@ -10,11 +10,13 @@
 <p align="center">
   <a href="#download">Download</a> ·
   <a href="docs/TOOLS.md">Explore the tools</a> ·
-  <a href="docs/PHOTOS-TO-PDF-ANDROID.md">Photos to PDF guide</a> ·
+  <a href="https://alexracing98.github.io/LocalConvert/photos-to-pdf-android/">Photos to PDF guide</a> ·
   <a href="docs/INSTALLATION.md">Installation</a> ·
   <a href="docs/PRIVACY.md">Privacy</a> ·
   <a href="SUPPORT.md">Get help</a>
 </p>
+
+[Prefer GitHub? Read the Android photos-to-PDF guide here.](docs/PHOTOS-TO-PDF-ANDROID.md)
 
 ## Download
 
