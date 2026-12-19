@@ -10,6 +10,7 @@
 <p align="center">
   <a href="#download">Download</a> ·
   <a href="docs/TOOLS.md">Explore the tools</a> ·
+  <a href="docs/PHOTOS-TO-PDF-ANDROID.md">Photos to PDF guide</a> ·
   <a href="docs/INSTALLATION.md">Installation</a> ·
   <a href="docs/PRIVACY.md">Privacy</a> ·
   <a href="SUPPORT.md">Get help</a>
