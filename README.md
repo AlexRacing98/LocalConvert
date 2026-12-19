@@ -2,6 +2,8 @@
   <img src="docs/assets/hero.svg" alt="LocalConvert — Your files. Your device. 45 offline tools for Android and Windows." width="100%">
 </p>
 
+<h1 align="center">LocalConvert by AlexRacing98</h1>
+
 <p align="center">
   <strong>Convert, edit, and organize your files—right where they belong.</strong><br>
   45 everyday tools. Local processing. No account or conversion uploads.
