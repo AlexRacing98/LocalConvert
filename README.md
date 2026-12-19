@@ -25,7 +25,7 @@
 
 | Platform | Requirements | Get started |
 | :-- | :-- | :-- |
-| **Android 2.1.0.3** | Android 8.0 or newer · no Google Play Services required | Download the APK and follow Android’s installation prompts. |
+| **Android 2.1.0.3** | Android 8.0 or newer · no Google Play Services required | [Install from HUAWEI AppGallery](https://appgallery.huawei.com/app/C119810213) or [download the APK from GitHub](https://github.com/AlexRacing98/LocalConvert/releases/download/android-v2.1.0.3/LocalConvert-2.1.0.3-Release.apk). |
 | **Windows 2.0.5.2** | 64-bit Windows 10, version 1809 or newer, or Windows 11 | Extract the **entire ZIP**, then open **LocalConvert.exe**. Keep the `_internal` folder beside it. |
 
 Windows includes its runtime: no separate Python or Microsoft Office installation is needed. The executable is currently unsigned.
