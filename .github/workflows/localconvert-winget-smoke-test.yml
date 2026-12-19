@@ -73,12 +73,28 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw 'WinGet manifest validation failed' }
           winget settings --enable LocalManifestFiles
           if ($LASTEXITCODE -ne 0) { throw 'Could not enable local manifests on the runner' }
-          winget install --manifest $manifest --accept-source-agreements --accept-package-agreements --disable-interactivity
-          if ($LASTEXITCODE -ne 0) { throw 'WinGet install failed' }
-          $env:Path = [Environment]::GetEnvironmentVariable('Path','Machine') + ';' + [Environment]::GetEnvironmentVariable('Path','User') + ';' + $env:Path
-          $exe = Get-Command LocalConvert.exe -CommandType Application
-          if (-not (Test-Path -LiteralPath (Join-Path (Split-Path -Parent $exe.Source) '_internal') -PathType Container)) { throw 'The packaged runtime is not beside LocalConvert.exe' }
-          $process = Start-Process -FilePath $exe.Source -WorkingDirectory $env:RUNNER_TEMP -WindowStyle Hidden -PassThru
+          $wg = (Get-Command winget.exe -CommandType Application).Source
+          $out = Join-Path $env:RUNNER_TEMP 'localconvert-winget-install.txt'
+          $err = Join-Path $env:RUNNER_TEMP 'localconvert-winget-error.txt'
+          $argsList = @('install','--manifest',('"' + $manifest + '"'),'--accept-source-agreements','--accept-package-agreements','--disable-interactivity')
+          $install = Start-Process -FilePath $wg -ArgumentList $argsList -RedirectStandardOutput $out -RedirectStandardError $err -PassThru
+          $exited = $install.WaitForExit(90000)
+          $transcript = Get-Content -Raw -LiteralPath $out
+          Write-Output $transcript
+          if (-not $exited) {
+            Stop-Process -Id $install.Id -ErrorAction SilentlyContinue
+            if ($transcript -notmatch 'Successfully installed') { throw 'WinGet did not finish installing within 90 seconds' }
+            Write-Output 'WinGet reported successful install before its wrapper timeout; checking installed files and launch separately.'
+          } elseif ($install.ExitCode -ne 0) {
+            Get-Content -LiteralPath $err
+            throw "WinGet install exited $($install.ExitCode)"
+          }
+          $roots = @( (Join-Path $env:LOCALAPPDATA 'Microsoft\WinGet\Packages'), (Join-Path $env:ProgramFiles 'WinGet\Packages') ) | Where-Object { Test-Path -LiteralPath $_ -PathType Container }
+          $packages = foreach ($root in $roots) { Get-ChildItem -LiteralPath $root -Directory -Filter 'AlexRacing98.LocalConvert*' }
+          $exe = @($packages | ForEach-Object { Get-ChildItem -LiteralPath $_.FullName -Recurse -File -Filter 'LocalConvert.exe' } | Where-Object { Test-Path -LiteralPath (Join-Path $_.DirectoryName '_internal') -PathType Container })
+          if ($exe.Count -ne 1) { throw "Expected one installed LocalConvert.exe with _internal beside it; found $($exe.Count)" }
+          Write-Output "Verified installed EXE and adjacent runtime: $($exe[0].FullName)"
+          $process = Start-Process -FilePath $exe[0].FullName -WorkingDirectory $env:RUNNER_TEMP -WindowStyle Hidden -PassThru
           try {
             Start-Sleep -Seconds 10
             if ($process.HasExited) { throw "LocalConvert exited during startup: $($process.ExitCode)" }
@@ -86,5 +102,4 @@ jobs:
           } finally {
             if (-not $process.HasExited) { Stop-Process -Id $process.Id }
           }
-          winget uninstall --id AlexRacing98.LocalConvert --exact --disable-interactivity
-          if ($LASTEXITCODE -ne 0) { throw 'WinGet uninstall failed' }
+          Write-Output 'Disposable runner will be discarded after the verified launch.'
