@@ -6,9 +6,10 @@ Download official builds from [AlexRacing98/LocalConvert Releases](https://githu
 
 **Requires Android 8.0 or newer.** Google Play Services are not required.
 
-1. Download [LocalConvert-2.1.0.3-Release.apk](https://github.com/AlexRacing98/LocalConvert/releases/download/android-v2.1.0.3/LocalConvert-2.1.0.3-Release.apk) on your Android device.
-2. Open the downloaded APK and follow Android’s installation prompts.
-3. Open **LocalConvert**, read the privacy policy and choose **Agree**, then select a tool from Home or Tools.
+- **HUAWEI AppGallery:** [Open LocalConvert in AppGallery](https://appgallery.huawei.com/app/C119810213) and tap **Install**.
+- **GitHub APK:** [Download the APK](https://github.com/AlexRacing98/LocalConvert/releases/download/android-v2.1.0.3/LocalConvert-2.1.0.3-Release.apk), then open it and follow Android’s installation prompts. If you already have an older GitHub build, read [Updating Android](#updating-android) first.
+
+After installing, open **LocalConvert**, review the privacy policy, and choose **Agree** to continue. Then pick a tool from **Home** or **Tools**.
 
 The app works locally. Camera access is used for QR scanning; files and images are selected through the device’s pickers. You do not need a LocalConvert account.
 
