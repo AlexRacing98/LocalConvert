@@ -17,6 +17,7 @@ jobs:
           $manifest = Join-Path $env:RUNNER_TEMP 'localconvert-manifests'
           New-Item -ItemType Directory -Path $manifest | Out-Null
           @'
+          # yaml-language-server: $schema=https://aka.ms/winget-manifest.version.1.10.0.schema.json
           PackageIdentifier: AlexRacing98.LocalConvert
           PackageVersion: 2.0.5.2
           DefaultLocale: en-US
@@ -24,6 +25,7 @@ jobs:
           ManifestVersion: 1.10.0
           '@ | Set-Content -Encoding utf8 -LiteralPath (Join-Path $manifest 'AlexRacing98.LocalConvert.yaml')
           @'
+          # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
           PackageIdentifier: AlexRacing98.LocalConvert
           PackageVersion: 2.0.5.2
           MinimumOSVersion: 10.0.17763.0
@@ -41,6 +43,7 @@ jobs:
           ManifestVersion: 1.10.0
           '@ | Set-Content -Encoding utf8 -LiteralPath (Join-Path $manifest 'AlexRacing98.LocalConvert.installer.yaml')
           @'
+          # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
           PackageIdentifier: AlexRacing98.LocalConvert
           PackageVersion: 2.0.5.2
           PackageLocale: en-US
