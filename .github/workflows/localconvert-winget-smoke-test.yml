@@ -94,12 +94,33 @@ jobs:
           $exe = @($packages | ForEach-Object { Get-ChildItem -LiteralPath $_.FullName -Recurse -File -Filter 'LocalConvert.exe' } | Where-Object { Test-Path -LiteralPath (Join-Path $_.DirectoryName '_internal') -PathType Container })
           if ($exe.Count -ne 1) { throw "Expected one installed LocalConvert.exe with _internal beside it; found $($exe.Count)" }
           Write-Output "Verified installed EXE and adjacent runtime: $($exe[0].FullName)"
-          $process = Start-Process -FilePath $exe[0].FullName -WorkingDirectory $env:RUNNER_TEMP -WindowStyle Hidden -PassThru
+          Add-Content -LiteralPath $env:GITHUB_ENV -Value ('LOCALCONVERT_TEST_EXE=' + $exe[0].FullName)
+      - name: Confirm LocalConvert opens a window
+        shell: pwsh
+        timeout-minutes: 2
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if (-not (Test-Path -LiteralPath $env:LOCALCONVERT_TEST_EXE -PathType Leaf)) { throw 'Installed executable was not available for launch.' }
+          $info = [System.Diagnostics.ProcessStartInfo]::new()
+          $info.FileName = $env:LOCALCONVERT_TEST_EXE
+          $info.WorkingDirectory = $env:RUNNER_TEMP
+          $info.UseShellExecute = $false
+          Write-Host "Launching LocalConvert from outside its install folder in Windows session $([System.Diagnostics.Process]::GetCurrentProcess().SessionId)."
+          $p = [System.Diagnostics.Process]::Start($info)
+          Write-Host "LocalConvert process started with PID $($p.Id)."
           try {
-            Start-Sleep -Seconds 10
-            if ($process.HasExited) { throw "LocalConvert exited during startup: $($process.ExitCode)" }
-            Write-Output 'Clean WinGet install and executable launch succeeded'
+            $deadline = [DateTime]::UtcNow.AddSeconds(35)
+            do {
+              $p.Refresh()
+              if ($p.HasExited) { throw "LocalConvert exited before showing a window (exit $($p.ExitCode))." }
+              if ($p.MainWindowHandle -ne [IntPtr]::Zero) {
+                Write-Host "Verified a visible LocalConvert window: $($p.MainWindowTitle)"
+                return
+              }
+              Start-Sleep -Seconds 1
+            } while ([DateTime]::UtcNow -lt $deadline)
+            throw 'The Windows runner could not see a LocalConvert window within 35 seconds.'
           } finally {
-            if (-not $process.HasExited) { Stop-Process -Id $process.Id }
+            $p.Refresh()
+            if (-not $p.HasExited) { Stop-Process -Id $p.Id -ErrorAction SilentlyContinue }
           }
-          Write-Output 'Disposable runner will be discarded after the verified launch.'
