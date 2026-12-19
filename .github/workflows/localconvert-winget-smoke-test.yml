@@ -1,0 +1,87 @@
+name: LocalConvert WinGet install smoke test
+on:
+  push:
+    branches:
+      - marketing/winget-validation-2.0.5.2
+permissions:
+  contents: read
+jobs:
+  fresh-windows:
+    runs-on: windows-2025
+    timeout-minutes: 12
+    steps:
+      - name: Validate manifest and install in disposable Windows
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $manifest = Join-Path $env:RUNNER_TEMP 'localconvert-manifests'
+          New-Item -ItemType Directory -Path $manifest | Out-Null
+          @'
+          PackageIdentifier: AlexRacing98.LocalConvert
+          PackageVersion: 2.0.5.2
+          DefaultLocale: en-US
+          ManifestType: version
+          ManifestVersion: 1.10.0
+          '@ | Set-Content -Encoding utf8 -LiteralPath (Join-Path $manifest 'AlexRacing98.LocalConvert.yaml')
+          @'
+          PackageIdentifier: AlexRacing98.LocalConvert
+          PackageVersion: 2.0.5.2
+          MinimumOSVersion: 10.0.17763.0
+          InstallerType: zip
+          NestedInstallerType: portable
+          ArchiveBinariesDependOnPath: true
+          ReleaseDate: 2026-12-16
+          Installers:
+          - Architecture: x64
+            NestedInstallerFiles:
+            - RelativeFilePath: LocalConvert\LocalConvert.exe
+            InstallerUrl: https://github.com/AlexRacing98/LocalConvert/releases/download/windows-v2.0.5.2/LocalConvert-Windows-2.0.5.2-portable.zip
+            InstallerSha256: ED22C4616B820659D81ECFA4DA97B909D81C965B3D6832E2FFA52E38E1704B7A
+          ManifestType: installer
+          ManifestVersion: 1.10.0
+          '@ | Set-Content -Encoding utf8 -LiteralPath (Join-Path $manifest 'AlexRacing98.LocalConvert.installer.yaml')
+          @'
+          PackageIdentifier: AlexRacing98.LocalConvert
+          PackageVersion: 2.0.5.2
+          PackageLocale: en-US
+          Publisher: AlexRacing98
+          PublisherUrl: https://github.com/AlexRacing98
+          PublisherSupportUrl: https://github.com/AlexRacing98/LocalConvert/blob/main/SUPPORT.md
+          PackageName: LocalConvert
+          PackageUrl: https://github.com/AlexRacing98/LocalConvert
+          License: Proprietary
+          LicenseUrl: https://github.com/AlexRacing98/LocalConvert/blob/main/LICENSE
+          ShortDescription: Offline tools for PDF, image, file, text, and everyday conversions.
+          Description: LocalConvert bundles 45 offline tools in a portable desktop app. Convert photos to PDFs, work with images and files, and process text locally without an account or uploads.
+          Tags:
+          - file-converter
+          - image-converter
+          - offline
+          - pdf
+          - productivity
+          - utility
+          ReleaseNotesUrl: https://github.com/AlexRacing98/LocalConvert/releases/tag/windows-v2.0.5.2
+          ManifestType: defaultLocale
+          ManifestVersion: 1.10.0
+          '@ | Set-Content -Encoding utf8 -LiteralPath (Join-Path $manifest 'AlexRacing98.LocalConvert.locale.en-US.yaml')
+          winget --version
+          if ($LASTEXITCODE -ne 0) { throw 'WinGet is unavailable on the runner' }
+          winget validate --manifest $manifest
+          if ($LASTEXITCODE -ne 0) { throw 'WinGet manifest validation failed' }
+          winget settings --enable LocalManifestFiles
+          if ($LASTEXITCODE -ne 0) { throw 'Could not enable local manifests on the runner' }
+          winget install --manifest $manifest --accept-source-agreements --accept-package-agreements --disable-interactivity
+          if ($LASTEXITCODE -ne 0) { throw 'WinGet install failed' }
+          $env:Path = [Environment]::GetEnvironmentVariable('Path','Machine') + ';' + [Environment]::GetEnvironmentVariable('Path','User') + ';' + $env:Path
+          $exe = Get-Command LocalConvert.exe -CommandType Application
+          if (-not (Test-Path -LiteralPath (Join-Path (Split-Path -Parent $exe.Source) '_internal') -PathType Container)) { throw 'The packaged runtime is not beside LocalConvert.exe' }
+          $process = Start-Process -FilePath $exe.Source -WorkingDirectory $env:RUNNER_TEMP -WindowStyle Hidden -PassThru
+          try {
+            Start-Sleep -Seconds 10
+            if ($process.HasExited) { throw "LocalConvert exited during startup: $($process.ExitCode)" }
+            Write-Output 'Clean WinGet install and executable launch succeeded'
+          } finally {
+            if (-not $process.HasExited) { Stop-Process -Id $process.Id }
+          }
+          winget uninstall --id AlexRacing98.LocalConvert --exact --disable-interactivity
+          if ($LASTEXITCODE -ne 0) { throw 'WinGet uninstall failed' }
