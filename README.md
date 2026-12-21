@@ -23,21 +23,21 @@
 ## Download
 
 <p align="center">
-  <a href="https://github.com/AlexRacing98/LocalConvert/releases/download/android-v2.1.0.3/LocalConvert-2.1.0.3-Release.apk"><img src="docs/assets/download-android.svg" alt="Download LocalConvert 2.1.0.3 for Android" width="235"></a>
+  <a href="https://github.com/AlexRacing98/LocalConvert/releases/download/android-v2.1.1.3/LocalConvert-2.1.1.3-Release.apk"><img src="docs/assets/download-android.svg" alt="Download LocalConvert 2.1.1.3 for Android" width="235"></a>
   &nbsp;
   <a href="https://github.com/AlexRacing98/LocalConvert/releases/download/windows-v2.0.6.2/LocalConvert-Windows-2.0.6.2-portable.zip"><img src="docs/assets/download-windows.svg" alt="Download LocalConvert 2.0.6.2 for Windows" width="235"></a>
 </p>
 
 | Platform | Requirements | Get started |
 | :-- | :-- | :-- |
-| **Android 2.1.0.3** | Android 8.0 or newer · no Google Play Services required | [Install from HUAWEI AppGallery](https://appgallery.huawei.com/app/C119810213) or [download the APK from GitHub](https://github.com/AlexRacing98/LocalConvert/releases/download/android-v2.1.0.3/LocalConvert-2.1.0.3-Release.apk). |
+| **Android 2.1.1.3** | Android 8.0 or newer · no Google Play Services required | [Download the APK from GitHub](https://github.com/AlexRacing98/LocalConvert/releases/download/android-v2.1.1.3/LocalConvert-2.1.1.3-Release.apk) or [check HUAWEI AppGallery](https://appgallery.huawei.com/app/C119810213) for the store version. |
 | **Windows 2.0.6.2** | 64-bit Windows 10, version 1809 or newer, or Windows 11 | Extract the **entire ZIP**, then open **LocalConvert.exe**. Keep the `_internal` folder beside it. |
 
 Windows includes its runtime: no separate Python or Microsoft Office installation is needed. The executable is currently unsigned.
 
-[Android release notes](https://github.com/AlexRacing98/LocalConvert/releases/tag/android-v2.1.0.3) · [Windows release notes](https://github.com/AlexRacing98/LocalConvert/releases/tag/windows-v2.0.6.2) · [Installation guide](docs/INSTALLATION.md)
+[Android release notes](https://github.com/AlexRacing98/LocalConvert/releases/tag/android-v2.1.1.3) · [Windows release notes](https://github.com/AlexRacing98/LocalConvert/releases/tag/windows-v2.0.6.2) · [Installation guide](docs/INSTALLATION.md)
 
-**New in Windows 2.0.6.2**
+**New in Android 2.1.1.3 and Windows 2.0.6.2**
 
 Settings now includes **Support on Ko-fi**. It opens Ko-fi in your browser only when you choose it. Tips are optional, and all 45 tools remain free and offline.
 
