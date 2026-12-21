@@ -7,15 +7,17 @@ Download official builds from [AlexRacing98/LocalConvert Releases](https://githu
 **Requires Android 8.0 or newer.** Google Play Services are not required.
 
 - **HUAWEI AppGallery:** [Open LocalConvert in AppGallery](https://appgallery.huawei.com/app/C119810213) and tap **Install**.
-- **GitHub APK:** [Download the APK](https://github.com/AlexRacing98/LocalConvert/releases/download/android-v2.1.0.3/LocalConvert-2.1.0.3-Release.apk), then open it and follow Android’s installation prompts. If you already have an older GitHub build, read [Updating Android](#updating-android) first.
+- **GitHub APK:** [Download the APK](https://github.com/AlexRacing98/LocalConvert/releases/download/android-v2.1.1.3/LocalConvert-2.1.1.3-Release.apk), then open it and follow Android’s installation prompts. If you already have an older GitHub build, read [Updating Android](#updating-android) first.
 
 After installing, open **LocalConvert**, review the privacy policy, and choose **Agree** to continue. Then pick a tool from **Home** or **Tools**.
 
 The app works locally. Camera access is used for QR scanning; files and images are selected through the device’s pickers. You do not need a LocalConvert account.
 
+The optional **Support on Ko-fi** button in Settings opens Ko-fi in your browser. LocalConvert still works offline and does not request internet permission.
+
 ### Updating Android
 
-Android 2.1.0.3 uses the same signing certificate as the GitHub release of Android 2.0.0.3. Install the update over that version to keep your local settings.
+Android 2.1.1.3 uses the same signing certificate as the GitHub releases of Android 2.1.0.3 and 2.0.0.3. Install the update over either version to keep your settings and history.
 
 Older GitHub APKs, including the previous GitHub 1.9.6 download, used a different certificate and cannot be updated directly with this build. If Android reports a signature conflict, save any needed files outside the app before uninstalling the old build and installing this one. Uninstalling clears local settings, history and recommendations.
 
@@ -59,7 +61,7 @@ These SHA-256 checksums identify the current published files. Compare the downlo
 
 | File | SHA-256 |
 | :-- | :-- |
-| `LocalConvert-2.1.0.3-Release.apk` | `8913f01d6abb03abe1189e7245f0fd5e24154b13add5bd326b3c3bccdd526079` |
+| `LocalConvert-2.1.1.3-Release.apk` | `dea373170b75a6d861bc69aac8cb141dd138a9779269045b78b446c4d58eb3ac` |
 | `LocalConvert-Windows-2.0.6.2-portable.zip` | `7d211b797f03c3fb6257880e2fc1a03e4092a520f3a0612b8ec7a5b84a014ed1` |
 
 Need more help? See [Support](../SUPPORT.md).
