@@ -25,13 +25,15 @@ The APK includes offline image decoders. HEIC/HEIF decoding requires an ARM devi
 
 **Requires 64-bit Windows 10 version 1809 or newer, or Windows 11.**
 
-1. Download [LocalConvert-Windows-2.0.5.2-portable.zip](https://github.com/AlexRacing98/LocalConvert/releases/download/windows-v2.0.5.2/LocalConvert-Windows-2.0.5.2-portable.zip).
+1. Download [LocalConvert-Windows-2.0.6.2-portable.zip](https://github.com/AlexRacing98/LocalConvert/releases/download/windows-v2.0.6.2/LocalConvert-Windows-2.0.6.2-portable.zip).
 2. Extract the **entire ZIP** to a normal folder.
 3. Open the extracted **LocalConvert** folder.
 4. Run **LocalConvert.exe**.
 5. Read the offline privacy policy and choose **Agree** to use the app. **Reject** closes it. The policy is also available in **Settings → Privacy**, in English and Simplified Chinese.
 
 Keep the `_internal` folder beside the executable. Do not move only the EXE or try to run it inside the ZIP. The included runtime means no separate Python or Microsoft Office installation is needed. This build has no Windows publisher signature.
+
+The optional **Support on Ko-fi** button in Settings opens Ko-fi in your browser. You can use all 45 tools offline without making a payment.
 
 ### Updating Windows
 
@@ -58,6 +60,6 @@ These SHA-256 checksums identify the current published files. Compare the downlo
 | File | SHA-256 |
 | :-- | :-- |
 | `LocalConvert-2.1.0.3-Release.apk` | `8913f01d6abb03abe1189e7245f0fd5e24154b13add5bd326b3c3bccdd526079` |
-| `LocalConvert-Windows-2.0.5.2-portable.zip` | `ed22c4616b820659d81ecfa4da97b909d81c965b3d6832e2ffa52e38e1704b7a` |
+| `LocalConvert-Windows-2.0.6.2-portable.zip` | `7d211b797f03c3fb6257880e2fc1a03e4092a520f3a0612b8ec7a5b84a014ed1` |
 
 Need more help? See [Support](../SUPPORT.md).
