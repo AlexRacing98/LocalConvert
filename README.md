@@ -91,7 +91,7 @@ Currency conversion uses a dated snapshot rather than live rates. You can import
 
 Found something that needs fixing? [Report a bug](https://github.com/AlexRacing98/LocalConvert/issues/new?template=bug_report.yml). Have an idea for another useful offline tool? [Suggest a feature](https://github.com/AlexRacing98/LocalConvert/issues/new?template=feature_request.yml).
 
-For help with installation or a private report, see [Support](SUPPORT.md). Changes are listed in the [changelog](CHANGELOG.md).
+For help with installation or a private report, see [Support](SUPPORT.md). See [Downloads](#download) for current Android and Windows release notes, or browse the [changelog archive](CHANGELOG.md).
 
 ---
 
