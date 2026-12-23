@@ -1,5 +1,7 @@
 # Changelog
 
+For current Android and Windows builds and release notes, see [Downloads](README.md#download). The entries below are the historical changelog through November 30, 2026.
+
 Release downloads are available on the [Releases page](https://github.com/AlexRacing98/LocalConvert/releases).
 
 ## Windows 1.9.4.1 — November 30, 2026
