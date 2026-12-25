@@ -93,6 +93,14 @@ Found something that needs fixing? [Report a bug](https://github.com/AlexRacing9
 
 For help with installation or a private report, see [Support](SUPPORT.md). See [Downloads](#download) for current Android and Windows release notes, or browse the [changelog archive](CHANGELOG.md).
 
+## Support LocalConvert
+
+LocalConvert is free, offline, and ad-free. If you find it useful, you can optionally support future development on Ko-fi.
+
+<p align="center">
+  <a href="https://ko-fi.com/localconvertbyalexracing98"><img src="docs/assets/support-me-on-kofi.png" alt="Support LocalConvert on Ko-fi" width="245"></a>
+</p>
+
 ---
 
 Made by **AlexRacing98**.
